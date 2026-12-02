@@ -11,7 +11,7 @@ class Parameters:
     mass: float = 2.2
     arm: float = 0.20  # CG-to-motor distance, unmeasured
     inertia: tuple = (0.025, 0.025, 0.045)  # diagonal kg m^2, unmeasured
-    max_thrust: float = 12.0  # N per motor, placeholder, NOT hardware evidence
+    max_thrust: float = 26.12  # N per motor from simulation.propeller(1.0) at 900 KV / 6S / 9 in; NOT bench evidence
     yaw_ratio: float = 0.015  # reaction torque / thrust, m, unmeasured
     motor_tau: float = 0.04  # seconds, thrust response approximation
     drag: float = 0.0  # world isotropic linear drag N/(m/s)
