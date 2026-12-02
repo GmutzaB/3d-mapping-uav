@@ -28,17 +28,18 @@ The user is investigating mounting compatibility and the lack of combination thr
 
 ## Propeller (each)
 
-- Diameter: 7 inches; pitch: 4.5 inches
-- Blades: 2; material: polycarbonate
-- Mass: 6.6 g
+- Diameter: **9 inches** (purchased with the 900 KV motors; supersedes earlier 7-inch props)
+- Pitch: still recorded as 4.5 inches from the older prop set until the 9-inch pitch is confirmed (pitch is not used in the thrust formula)
+- Blades: 2; material: polycarbonate (from earlier candidate; re-verify on the 9-inch set)
+- Mass: 6.6 g (from earlier 7-inch candidate; re-weigh the 9-inch props)
 - Hub diameter: 13.5 mm; hub thickness: 7.5 mm
 - Bore: 5 mm (user specification labeled “shaft”)
 
 ## Motor (each; transcribed from image)
 
-- KV: 1500; rated LiPo: 5–6S
-- Dimensions: diameter 33.4 × 34.7 mm
-- Mass including cable: 46.7 g
+- KV: **900**; rated LiPo: 6S (purchased motors; supersedes earlier 1500 KV candidate)
+- Dimensions: diameter 33.4 × 34.7 mm (from earlier candidate image; re-verify on the 900 KV units)
+- Mass including cable: 46.7 g (from earlier candidate image; re-weigh the 900 KV units)
 - Shaft diameter: 4 mm
 - Lead: 20 AWG, 230 mm
 - Configuration: 12N14P
@@ -47,15 +48,17 @@ The user is investigating mounting compatibility and the lack of combination thr
 - Peak current (60 seconds): 47.1 A
 - Maximum power (60 seconds): 1089 W
 
-These peak ratings are not hover consumption or continuous ratings. The image does not
-establish the current or thrust with this specific propeller. Check the actual propeller
-mount/adapter dimensions: a listed 4 mm motor shaft and 5 mm propeller bore alone do not
-establish fit, since a separate propeller mount may be used.
+Mechanical and electrical peak ratings above still come from the earlier motor image and
+may not match the purchased 900 KV motors. They are not hover consumption or continuous
+ratings, and they do not establish current or thrust with this specific propeller. Check
+the actual propeller mount/adapter dimensions: a listed 4 mm motor shaft and 5 mm
+propeller bore alone do not establish fit, since a separate propeller mount may be used.
 
 ## Battery
 
-Provisional 6S, 4500 mAh, 50C LiPo; nominal model voltage 22.2 V.
-Mass: **618 g**, supplied by the user. Exact model is unknown.
+Purchased **6S, 9000 mAh, 80C LiPo**; nominal model voltage 22.2 V.
+Mass: previously listed as **618 g** for the older 4500 mAh candidate — re-weigh the
+9000 mAh pack and update the mass budget. Exact model/brand still to be recorded.
 
 ## Mapping payload
 

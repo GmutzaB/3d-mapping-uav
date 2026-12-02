@@ -8,7 +8,7 @@ os.environ.setdefault("MPLCONFIGDIR", str(Path(__file__).parent / ".mplconfig"))
 import numpy as np
 
 
-def propeller(throttle, motor_kv=1500, battery_cells=6, prop_diameter_in=7):
+def propeller(throttle, motor_kv=900, battery_cells=6, prop_diameter_in=9):
     """Empirical static thrust estimate, independent of the flow solver."""
     rho, diameter = 1.225, prop_diameter_in * 0.0254
     rpm = motor_kv * (3.7 * battery_cells) * 0.80 * throttle
@@ -74,13 +74,13 @@ def main():
     parser.add_argument("--viscosity", type=float, default=0.001,
                         help="Effective kinematic viscosity [m²/s], deliberately above air viscosity")
     parser.add_argument("--output", type=Path, default=Path("outputs"))
-    parser.add_argument("--prop-diameter-in", type=float, default=7)
+    parser.add_argument("--prop-diameter-in", type=float, default=9)
     parser.add_argument("--prop-pitch-in", type=float, default=4.5, help="Recorded only; pitch effects are not modeled")
     parser.add_argument("--mass-kg", type=float, default=2.2, help="Assumed total takeoff mass including battery and payload")
-    parser.add_argument("--motor-kv", type=float, default=1500)
+    parser.add_argument("--motor-kv", type=float, default=900)
     parser.add_argument("--battery-cells", type=int, default=6)
-    parser.add_argument("--battery-mah", type=float, default=4500)
-    parser.add_argument("--battery-c", type=float, default=50)
+    parser.add_argument("--battery-mah", type=float, default=9000)
+    parser.add_argument("--battery-c", type=float, default=80)
     parser.add_argument("--force-thickness", type=float, default=0.05,
                         help="Fixed forcing thickness [m], shared across grid comparisons")
     args = parser.parse_args()
